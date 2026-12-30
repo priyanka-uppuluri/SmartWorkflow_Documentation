@@ -1,5 +1,5 @@
 # SmartWorkflow
-
+![SmartWorkflow Banner](SmartWorkflow_Banner.png)
 ### Smart Project and Task Management System
 
 SmartWorkflow is a web-based project and task management application designed to improve productivity, task organization, and team collaboration. It provides a centralized platform to manage projects, organize tasks, monitor progress, and automate selected workflow activities.
